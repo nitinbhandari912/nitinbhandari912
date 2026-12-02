@@ -16,7 +16,7 @@
   <line x1="345" y1="56" x2="345" y2="132" stroke="#21262d" stroke-width="1"/>
 
   <text x="420" y="72" fill="#8b949e" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="600" text-anchor="middle">BREAKDOWN</text>
-  <text x="420" y="95" fill="#2cbb5d" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Easy: 195</text>
-  <text x="420" y="112" fill="#ffc01e" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Medium: 160</text>
+  <text x="420" y="95" fill="#2cbb5d" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Easy: 194</text>
+  <text x="420" y="112" fill="#ffc01e" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Medium: 161</text>
   <text x="420" y="129" fill="#ef4743" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Hard: 32</text>
 </svg>
